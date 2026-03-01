@@ -117,11 +117,3 @@ if uploaded_file is not None:
         summary = helper.generate_summary(" ".join(df['message'].tail(200).tolist()))
         st.write("Summary of the conversation:")
         st.write(summary)
-
-    # Ask Insights from LLM
-    # if st.sidebar.button("Ask Chat Insights"):
-    #     question = st.chat_input("Enter your question about the WhatsApp chat:")
-    #     if question is not None:
-    #         response = helper.call_huggingface_llm(question, raw_chat_text)
-    #         print("response: ", response)
-    #         st.write(response)
